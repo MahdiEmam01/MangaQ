@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# نقشهٔ سایت — قبل از انتشار، دامنهٔ نمونه را با دامنهٔ واقعی جایگزین کنید
+Sitemap: https://mangaq.example.com/sitemap.xml
